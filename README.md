@@ -1,6 +1,6 @@
 # ♻️ EcoScan – AI-Powered Waste Classification System  
 
-**Live Demo:** [https://eco-scan.netlify.app](https://eco-scan.netlify.app)  
+**Live Demo:** [https://eco-scan-seven.vercel.app](https://eco-scan-seven.vercel.app/)  
 **GitHub Repo:** [https://github.com/Ake544/ecoscan](https://github.com/Ake544/ecoscan)  
 
 *A deep learning–powered platform that classifies waste materials and estimates their value using computer vision and transfer learning.*  
