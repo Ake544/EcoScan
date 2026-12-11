@@ -1,4 +1,4 @@
-# ♻️ EcoScan – AI-Powered Waste Classification System  
+#  EcoScan – AI-Powered Waste Classification System  
 
 **Live Demo:** [https://eco-scan-seven.vercel.app](https://eco-scan-seven.vercel.app/)  
 **GitHub Repo:** [https://github.com/Ake544/ecoscan](https://github.com/Ake544/ecoscan)  
@@ -7,22 +7,22 @@
 
 ---
 
-## 🚀 **Features**  
-🖼️ **Image Upload & Drag-and-Drop**: Upload or drop waste images for instant analysis.  
+##  **Features**  
+ **Image Upload & Drag-and-Drop**: Upload or drop waste images for instant analysis.  
 
-🤖 **AI Classification**: Supports **12+ waste types** (plastic, glass, metal, paper, etc.).  
+ **AI Classification**: Supports **12+ waste types** (plastic, glass, metal, paper, etc.).  
 
-⚖️ **Value Estimation**: Calculates estimated recycling value based on material type and weight.  
+ **Value Estimation**: Calculates estimated recycling value based on material type and weight.  
 
-📊 **Confidence Meter**: Displays classification confidence with a progress bar.  
+ **Confidence Meter**: Displays classification confidence with a progress bar.  
 
-🌍 **Recycling Tips**: Provides disposal/recycling suggestions for each material.  
+ **Recycling Tips**: Provides disposal/recycling suggestions for each material.  
 
-⚡ **FastAPI Backend**: RESTful API with ML model integration.  
+ **FastAPI Backend**: RESTful API with ML model integration.  
 
 ---
 
-## 🛠️ **Tech Stack**  
+##  **Tech Stack**  
 | **Area**       | **Tools/Libraries**                                                                                                  |  
 |----------------|----------------------------------------------------------------------------------------------------------------------|  
 | **Backend**    | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) |  
@@ -31,7 +31,7 @@
 
 ---
 
-## 📦 **How to Run Locally**  
+## **How to Run Locally**  
 
 1. **Clone the repo**:  
    ```bash
